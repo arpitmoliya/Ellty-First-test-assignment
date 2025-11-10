@@ -1,16 +1,94 @@
-# React + Vite
+# 🧩 Frontend Test Assignment — Page Selector Component
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a **Vite + React** implementation of the “Page Selector” component based on the provided Figma design.  
+It demonstrates **pixel-perfect UI replication**, **clean modular structure**, and **functional interactivity** using **plain CSS and React Hooks**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Demo
 
-## React Compiler
+🔗 **View Live:** [https://arpitmoliya.github.io/Ellty-First-test-assignment/](https://arpitmoliya.github.io/Ellty-First-test-assignment/)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 📋 Overview
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+This component replicates a card interface with:
+
+- A **Select All** checkbox
+- A list of **individual page checkboxes**
+- A **Done** button  
+- Responsive layout and accessible behavior
+
+When you click **Done**, it displays the selected pages (demo behavior).
+
+---
+
+## 🧠 Features
+
+✅ Pixel-perfect recreation from Figma  
+✅ Modular, component-based React structure  
+✅ Accessible checkboxes (`<input type="checkbox">`)  
+✅ Uses **Vite** for fast development and build  
+✅ Plain CSS — no external UI libraries  
+✅ Hosted free on **GitHub Pages**
+
+---
+
+## 🏗️ Tech Stack
+
+| Layer | Technology |
+|--------|-------------|
+| Framework | React (Vite) |
+| Language | JavaScript (ES6+) |
+| Styling | Plain CSS per component |
+| Bundler | Vite |
+| Hosting | GitHub Pages |
+
+---
+
+## 📂 Folder Structure
+
+```shell
+src/
+  index.jsx
+  App.jsx
+  styles.css
+  components/
+    Button/
+      Button.js
+      Button.css
+    Checkbox/
+      Checkbox.js
+      Checkbox.css
+    PageSelector/
+      PageSelector.js
+      PageSelector.css
+vite.config.js
+package.json
+```
+
+---
+
+## 🧱 Components Overview
+
+- 🔲 Checkbox
+	•	Built using a native <input type="checkbox">
+	•	Custom-styled square checkbox with blue fill and white checkmark
+	•	Fully keyboard and screen-reader accessible
+
+- 🟡 Button
+	•	Simple reusable button styled with yellow background
+	•	Subtle hover and active effects
+
+- 📦 PageSelector
+	•	Handles state management for Select All and individual pages
+	•	Displays all page options and Done button
+	•	Shows alert with selected pages (for demo)
+
+- 🧾 Code Conventions
+	•	Functional React components only
+	•	Each component has its own CSS file
+	•	Uses React Hooks (useState, useEffect)
+	•	Accessible and responsive HTML structure
+	•	Follows clean and readable code patterns

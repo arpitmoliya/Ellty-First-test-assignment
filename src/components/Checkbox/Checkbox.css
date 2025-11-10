@@ -1,0 +1,64 @@
+/* Container aligns checkbox + label text if provided */
+.checkbox-label {
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  position: relative;
+  gap: 8px;
+  user-select: none;
+}
+
+/* Hide the native checkbox but keep it accessible */
+.checkbox-input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* Custom styled box */
+.checkbox-custom {
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  border: 1px solid #e6e6e6;
+  background: #fff;
+  transition: all 0.15s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+/* When checked */
+.checkbox-input:checked + .checkbox-custom {
+  background-color: #2d66f6;
+  border-color: #2d66f6;
+}
+
+/* Check mark drawn with pseudo-element */
+.checkbox-input:checked + .checkbox-custom::after {
+  content: "";
+  width: 10px;
+  height: 6px;
+  border-left: 2px solid white;
+  border-bottom: 2px solid white;
+  transform: rotate(-45deg);
+  display: block;
+  position: relative;
+  bottom: 2px;
+}
+
+/* Hover/focus effects */
+.checkbox-label:hover .checkbox-custom {
+  border-color: #b4b4b4;
+}
+.checkbox-input:focus + .checkbox-custom {
+  outline: 2px solid rgba(45, 102, 246, 0.2);
+  outline-offset: 2px;
+}
+
+.checkbox-text {
+  font-size: 14px;
+  color: #404040;
+}

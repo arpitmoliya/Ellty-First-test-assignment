@@ -1,0 +1,35 @@
+:root {
+  --bg: #e6e6e6;
+  --font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+.app-root {
+  min-height: 100vh;
+  background: var(--bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px;
+  font-family: var(--font-family);
+  color: #222;
+}
+
+.frame {
+  width: 500px;
+  background: white;
+  padding: 56px 64px;
+  display: flex;
+  justify-content: center;
+}
